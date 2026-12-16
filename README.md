@@ -1,5 +1,9 @@
 # metodologias-openspec
 
+**Autor:** Anderson Mauricio Gordillo Hernández
+
+**Asignatura:** Metodologías para el Desarrollo de Software (maestría)
+
 Experimento académico de la asignatura **Metodologías para el Desarrollo de Software** (maestría). Aplica *Spec-Driven Development* (SDD) con [OpenSpec](https://github.com/Fission-AI/OpenSpec) y Scrum en Jira al caso de **TecnoSoporte**, una empresa ficticia de 80 empleados que hoy gestiona su soporte informático por correo y mensajería. Como consecuencia, se pierden solicitudes, no hay priorización ni seguimiento y faltan indicadores.
 
 > Este repositorio contiene **solo especificación, planificación y evaluación**. No se ha implementado código de la aplicación.
